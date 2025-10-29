@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Invoice Summary</title>
+    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}" type="image/x-icon">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+        }
+
+        .table-container {
+            overflow-x: auto; /* ✅ enables horizontal scroll if needed */
+        }
+
+        table {
+            border-collapse: collapse;
+            width: max-content; /* ✅ allow natural width of content */
+            min-width: 100%;
+        }
+
+        th, td {
+            border: 1px solid #ccc;
+            padding: 8px 12px;
+            text-align: left;
+            white-space: nowrap; /* ✅ prevents text from wrapping */
+        }
+
+        th {
+            background-color: #f2f2f2;
+        }
+
+        .warning {
+            color: red;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Invoice Summary</h2>
+
+    {% if data %}
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    {% for col in data[0].keys() %}
+                        <th>{{ col }}</th>
+                    {% endfor %}
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in data %}
+                <tr>
+                    {% for val in row.values() %}
+                        <td>{{ val }}</td>
+                    {% endfor %}
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    {% else %}
+        <p class="warning">⚠️ No data found to display.</p>
+    {% endif %}
+
+</body>
+</html>

@@ -1,0 +1,32 @@
+Qty in
+Units * No. of
+PKT /
+Unit   = Good qty 
+
+Gross value = ref doc net 
+
+CGST
+Amount = SGST /UGST AMT 
+
+cgst amount = cgst amount 
+
+
+GR DATE = Inv Date
+Invoice Date = Inv Date
+
+
+Base value =Ref Doc Gross
+
+MRP/PACK =MRP
+
+Batch No = Batch code
+
+Var /Pack desc=MATERIAL Desc
+
+Pack code /(CAT) =mATERIAL
+
+
+GST INVOICE NO = GST INVOICE No
+
+SAP REference no = Invoice No
+

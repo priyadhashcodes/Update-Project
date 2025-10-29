@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Track Your Mood</h2>
+
+<form method="POST" action="{{ url_for('app_routes.mood') }}">
+    <label><input type="radio" name="mood" value="Happy"> 😀 Happy</label><br>
+    <label><input type="radio" name="mood" value="Neutral"> 😐 Neutral</label><br>
+    <label><input type="radio" name="mood" value="Sad"> 😔 Sad</label><br>
+    <label><input type="radio" name="mood" value="Angry"> 😡 Angry</label><br>
+
+    <label>Note (optional):</label><br>
+    <textarea name="note" rows="4" cols="40"></textarea><br><br>
+
+    <button type="submit">Save Mood</button>
+</form>
+
+<!-- Friendly response -->
+{% if message %}
+    <div style="margin-top: 20px; font-size: 1.2rem; color: #4b0082;">
+        {{ message }}
+    </div>
+{% endif %}
+{% endblock %}
+

@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Billing Excel Processor</title>
+</head>
+<body>
+    <h2>Upload Excel for Billing</h2>
+    <form method="POST" enctype="multipart/form-data">
+        <label for="template">Choose Template:</label>
+        <select name="template" required>
+            <option value="template1">Template 1 (No GD)</option>
+            <option value="template2">Template 2 (With GD)</option>
+        </select>
+        <br><br>
+        <input type="file" name="excel_file" accept=".xlsx" required>
+        <br><br>
+        <button type="submit">Upload and Convert</button>
+    </form>
+</body>
+</html>

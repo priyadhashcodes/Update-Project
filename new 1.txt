@@ -1,0 +1,128 @@
+Main final file      =  data Sample file
+
+
+ A columns Collection Date = Collected Date  B  columns
+ 
+ 
+ 
+B columns Company Code=RPP-CMP-1
+C columns Client Code =RPP-CLT-1
+D columns FC Code= MSPT
+E columns Store Code= Retailer Code COLUMNS J
+
+F columns Invoice No= Invoice NumberCOLUMNS M
+
+columns G Collected Amount=Collected Amount P
+
+
+columns H Collection Mode (Cash,Cheque,UPI,NEFT,Online)=Collected Mode COLUMNS Q 
+
+
+columns I Ref No.= Reference Numbercolumns T
+
+
+Due Date J COLUMNS = EMPTY
+
+Bank ID COLUMNS K= Bank COLUMNS S
+
+
+Remark COLUMNS L =EMPTY
+System Ref No.COLUMNS M =EMPTY
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+  
+  
+  
+  HUL :
+  
+Final File  :  
+  
+O Columns amount : Vlookup  main file A columns A  == Invoice Number columns A, collected amount 
+
+columns B 
+
+
+0 columns amount =Vlookup(A2,A:B,2,0)
+
+Vlookup(Bill No , Invoice Number :collected aMOUNT ,2,0
+
+
+
+Amt-O/S Amount = value 
+
+
+
+
+
+collected Date : Today()
+
+
+
+Mode : Payment Mode Sheet 3 
+
+Cash
+
+
+Note Important :   Mode,collection date, amount
+
+
+NEFT/UPI  :
+
+
+Collection date =Today ()
+
+Amount =Vlookup()
+
+Chq/DD No Main File 
+
+
+rEF no cDMS FILE
+= Bill No , Invoice Number :collected aMOUNT ,4,0
+
+
+Invoice Number	Collected Amount
+Collected Mode
+
+Reference Number
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

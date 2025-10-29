@@ -1,0 +1,35 @@
+Name,Age,City
+Rani,28,Chennai
+tamil,22,Trichy
+usha,31,Madurai
+
+
+
+import requests
+from flask import Flask, request, jsonify, render_template
+
+app = Flask(__name__)
+
+@app.route('/')
+def home():
+    return render_template('form.html')
+
+@app.route('/submit-form', methods=['POST'])
+def submit_form():
+    try:
+        data = request.get_json()
+        print("Received from frontend:", data)
+
+        # ✅ Correct URL
+        google_script_url = 'https://script.google.com/macros/s/AKfycbyetz3TeV4SNM01brFdLl1hbvzSrcylagthZYjvHS1qHFXKe5iydybZuyQpd9DtpCK8pg/exec'
+
+        response = requests.post(
+            google_script_url,
+            json=data,
+            headers={'Content-Type': 'application/json'}
+        )
+
+        return jsonify({"status": "success", "response": response.text})
+
+    except Exception as e:
+        return jsonify({"status": "error", "message": str(e)}), 500

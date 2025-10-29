@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(to bottom, #ff6f61, #7b5e8a);
+  color: #fff;
+  text-align: center;
+}
+
+header {
+  background-color: #ff6f61;
+  padding: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 2.8rem;
+  color: #00f7e3;
+  text-shadow: 2px 2px 2px #444;
+}
+
+.invitation-container {
+  padding: 30px 20px;
+}
+
+.photos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.photo-card {
+  position: relative;
+  background: white;
+  padding: 10px;
+  border-radius: 20px;
+  width: 200px;
+}
+
+.photo-card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.ribbon {
+  position: absolute;
+  top: 10px;
+  right: -30px;
+  background: #f45b69;
+  color: white;
+  padding: 5px 40px;
+  transform: rotate(45deg);
+  font-size: 0.9rem;
+  font-weight: bold;
+  box-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+.details {
+  margin-top: 30px;
+}
+
+.details p {
+  font-size: 1.2rem;
+  margin: 10px 0;
+}
+
+.map-link, .rsvp-button {
+  display: inline-block;
+  margin: 15px 10px;
+  padding: 10px 20px;
+  background-color: #00f7e3;
+  color: #333;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: bold;
+}

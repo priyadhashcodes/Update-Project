@@ -1,0 +1,46 @@
+
+
+HYDA :
+
+1LT  =  MH Enterprises = Price 136
+        Sri Venkatewara enterprises =Price 136
+		SR Enterprises = Price 136
+		
+5LT = Sri Venkatewara enterprises =Price 705
+      MH Enterprises =Price 706
+	 
+15lt =Sri Venkatewara enterprises =Price 2060
+
+
+HYDK  
+
+
+1LT = Sri Venkatewara enterprises =Price 136
+      MH Enterprises = Price 137,136
+	  SR Enterprises = Price 136
+	  
+	  
+5LT = Sri Venkatewara enterprises =Price 705
+      SR Enterprises = Price 705
+	  
+15LT =MH Enterprises =Price 2060
+	  
+
+LMPI 
+
+1LT = MH Enterprises =Price 136
+      Sri Venkatewara enterprises =Price 136
+
+
+5LT = MH Enterprises =Price 706
+      Sri Venkatewara enterprises =Price 705
+  
+
+15LT =MH Enterprises =Price 2060
+      Sri Venkatewara enterprises =Price 2060
+
+
+
+
+	  
+

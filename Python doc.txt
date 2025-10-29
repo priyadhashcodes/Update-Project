@@ -1,0 +1,29 @@
+
+
+
+8/4
+floating point values 
+
+
+qutotent part 
+
+
+5//2 
+2
+
+only integer part = //
+
+only float part =/
+
+
+BODMAS RULE:
+
+B=(){}[]
+O=Orders square roots
+D=%
+M=*
+A=+
+S=-
+
+
+

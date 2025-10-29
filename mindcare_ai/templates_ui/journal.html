@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>📝 Emotional Journal</h2>
+<p>Write what’s on your mind. I’ll respond like a kind friend.</p>
+
+<form method="POST" action="{{ url_for('app_routes.journal') }}">
+    <textarea name="entry" rows="8" cols="60" placeholder="Write your thoughts..."></textarea><br><br>
+    <button type="submit">Get Reflection</button>
+</form>
+
+{% if response %}
+    <hr>
+    <h3>💬 AI Reflection</h3>
+    <div style="white-space: pre-line; font-size: 1.1rem; color: #333;">
+        {{ response }}
+    </div>
+{% endif %}
+{% endblock %}

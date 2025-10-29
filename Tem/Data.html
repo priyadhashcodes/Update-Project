@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Excel Splitter Tool</title>
+</head>
+<body>
+  <h2>📁 Upload Excel File and Split by Column</h2>
+  <form method="POST" enctype="multipart/form-data">
+    <label>Upload Excel File:</label><br>
+    <input type="file" name="excel_file" accept=".xlsx" required><br><br>
+    <label>Sheet Name (optional):</label><br>
+    <input type="text" name="sheet_name"><br><br>
+
+    <label>Column Number to Split By:</label><br>
+    <input type="number" name="column_number" min="1" required><br><br>
+
+    <input type="submit" value="Split Now">
+  </form>
+</body>
+</html>

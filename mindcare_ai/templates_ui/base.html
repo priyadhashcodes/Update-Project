@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MindCare AI</title>
+
+    <!-- Add Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 20px;
+            background-color: #f5f7fa;
+            color: #222;
+        }
+
+        nav {
+            margin-bottom: 20px;
+        }
+
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #5b21b6;
+            font-weight: 500;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #4b0082;
+        }
+
+        p, a {
+            font-size: 1.1rem;
+        }
+
+        hr {
+            border: none;
+            height: 1px;
+            background-color: #ccc;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="{{ url_for('app_routes.home') }}">🏠 Home</a> |
+        <a href="{{ url_for('app_routes.mood') }}">📝 Mood Tracker</a>
+        <a href="{{ url_for('app_routes.journal') }}">📔 Journal</a>
+    </nav>
+    <hr>
+    {% block content %}{% endblock %}
+</body>
+</html>

@@ -1,0 +1,16 @@
+Date	Document Details	Reference	Doc. No	Adj. Amt. (Rs.)	Debit (Rs).	Credit (Rs)	Balance (Rs)	Remarks	Remarks2	Type	Adjustment Reference	Text	Credit/Debit Memo Text
+21/08/25	Opening Balance			0	0	0	2585818.97						
+21/08/25	HUL New Manual Bill	9529066012	12583017	0	672556.41	0	3258375.38						
+21/08/25	Invoice	9529066009	12583020	0	609851.08	0	3868226.46						
+	AR TDS Receivable		400028728	-900.91	0	0	0						
+	AR TDS Receivable		400028728	-643.35	0	0	0						
+	AR TDS Receivable		400028728	-150.04	0	0	0						
+	AR TDS Receivable		400028728	-89.78	0	0	0						
+	AR TDS Receivable		400028730	-472.94	0	0	0						
+	Post-tax claim		8105712924	-9720	0	0	0						
+21/08/25	Invoice	9529066010	12583021	0	625672.18	0	4493898.64						
+21/08/25	Invoice	9529066011	12583022	0	91160.95	0	4585059.59						
+21/08/25	GT Rtn Bill No Tax	5029270063	12586094	0	0	463298.49	4121761.1	STN00509			"Chq:785225,"		
+21/08/25	Rcpt doc - Cheques	785223	1400241505	0	0	2039732.4	2082028.7				"Chq:785223,"		
+21/08/25	AR TDS Receivable	AR-TDS-250821-2	400029071	0	0	1710.34	2080318.36					43A593-9529066009-2025	
+21/08/25	Closing Balance			0	0	0	2080318.36						

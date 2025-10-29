@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Outlet Code Validation</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    label {
+      display: flex;
+      flex-direction: column;
+      max-width: 300px;
+      margin-bottom: 20px;
+    }
+    .required-star {
+      color: red;
+    }
+    input[type="text"] {
+      padding: 8px;
+      font-size: 1rem;
+      border: 2px solid #ccc;
+      border-radius: 5px;
+    }
+    input.error-border {
+      border: 2px solid red;
+    }
+    .error-msg {
+      color: red;
+      font-size: 0.8rem;
+      margin-top: 4px;
+      min-height: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <label>
+    <div>Outlet Code <span class="required-star">*</span></div>
+    <input type="text" id="outletCode" maxlength="9" required autocomplete="off">
+    <span id="outletCodeError" class="error-msg"></span>
+  </label>
+
+  <script>
+    const outletCodeInput = document.getElementById("outletCode");
+    const outletCodeError = document.getElementById("outletCodeError");
+
+    outletCodeInput.addEventListener("blur", function () {
+      const input = this.value.trim();
+      const pattern = /^RPP-S\d{1,5}$/;
+
+      if (input === "" || !pattern.test(input)) {
+        outletCodeError.textContent = "Enter valid Outlet Code like RPP-S123";
+        outletCodeInput.classList.add("error-border");
+      } else {
+        outletCodeError.textContent = "";
+        outletCodeInput.classList.remove("error-border");
+      }
+    });
+  </script>
+
+</body>
+</html>
